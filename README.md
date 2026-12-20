@@ -26,7 +26,7 @@ The system simulates a real-world trading environment where multiple warehouse u
 
 ### ⚙️ Core Functionality
 - **Multi-threading** — 20+ threads simulate concurrent warehouse operations
-- **Thread Safety** — mutex-based synchronization prevents race conditions
+- **Thread Synchronization** — uses mutexes and lock guards to coordinate concurrent access to shared inventory resources.
 - **OOP Design** — abstract Product base class with TaxableProduct (+15%) and DiscountedProduct (-10%)
 - **Smart Pointers** — std::shared_ptr for safe memory management across threads
 - **STL Containers** — std::map for O(log n) product operations, std::vector for orders and threads
@@ -132,18 +132,66 @@ g++ -std=c++17 -pthread main.cpp product.cpp TaxableProduct.cpp DiscountedProduc
 
 ---
 
-## 👥 Contributors
 
-All contributors are students at the **University of KwaZulu-Natal (UKZN)** — COMP315
+## 👥 Development Team & Contributions
 
-| # | Name | Role |
-|---|---|---|
-| 1 | Ndabezinhle Mbatha | Project Coordination |
-| 2 | Khethukuthula Fortune Mnyandu | Concurrency & Order Processing |
-| 3 | Kwanele Mthimkhulu | Inventory Operations |
-| 4 | Anele Zamabomvu Ngubane | Testing, Validation & Report Editing |
-| 5 | Msizi Mzomuhle Shamase | System Architecture and UML |
-| 6 | Khethelo Siyanda Zondi | Product Classes Implementation |
+This project was collaboratively developed by **The Code Fellas**,
+a six-member team of Computer Science students at the
+**University of KwaZulu-Natal (UKZN)** as part of the COMP315 module.
+
+### Team Members
+
+| Name | Area of Responsibility | 
+|---|---|
+| Ndabezinhle Mbatha | Project Coordination  |
+| Khethukuthula Fortune Mnyandu | Concurrency & Order Processing  |
+| Kwanele Mthimkhulu | Inventory Operations | 
+| Anele Zamabomvu Ngubane | Testing, Validation & Report Editing | 
+| Msizi Mzomuhle Shamase | System Architecture & UML | 
+| Khethelo Siyanda Zondi | Product Classes Implementation | 
+
+### Individual Contributions
+
+#### Ndabezinhle Mbatha
+- Project coordination.
+
+#### Khethukuthula Fortune Mnyandu
+- Concurrency and order processing.
+- Multithreaded order processing using C++.
+- Thread synchronization using mutexes and lock guards.
+- Concurrency control and shared inventory access.
+
+#### Kwanele Mthimkhulu
+- Inventory operations.
+
+#### Anele Zamabomvu Ngubane
+- Software testing and validation.
+- Project report editing.
+
+#### Msizi Mzomuhle Shamase
+- System architecture.
+- UML modelling and design.
+
+#### Khethelo Siyanda Zondi
+- Product class implementation.
+
+### Collaboration
+
+The project was developed through a collaborative academic
+development process, with team members responsible for different
+components of the system.
+
+---
+
+## 🔮 Future Improvements
+
+- Strengthen concurrency control by ensuring stock validation and inventory updates occur within a single synchronized operation.
+- Introduce automated unit tests and concurrent stress testing.
+- Improve input validation and exception handling.
+- Implement persistent inventory and order storage.
+- Introduce a thread pool to improve scalability.
+- Enhance order processing logs and reporting.
+- Develop a graphical user interface (GUI).
 
 ---
 
